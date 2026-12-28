@@ -6,6 +6,7 @@ Lagos, Nigeria (GMT+1) · Founder at **AkohTech Labs** · Open to Global Remote 
 [![PageAssay](https://img.shields.io/badge/Live_SaaS-pageassay.com-0f172a?style=flat-square&logo=googlechrome&logoColor=white)](https://pageassay.com/)
 [![MariRealty](https://img.shields.io/badge/Live_Platform-marirealty.ng-0B192C?style=flat-square&logo=googlechrome&logoColor=white)](https://www.marirealty.ng/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-micheal--akoh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/micheal-akoh)
+[![Kaggle](https://img.shields.io/badge/Kaggle_Models-akohmicheal-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/akohmicheal/models)
 [![Email](https://img.shields.io/badge/Email-akohmicheal%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:akohmicheal@gmail.com)
 
 ---
@@ -55,7 +56,7 @@ Currently building and operating **[PageAssay](https://pageassay.com/)** (a pre-
   * **Dual-Stream Forensic Pipeline:** Combines spatial visual artifact detection with frequency-domain spectrum analysis to expose subtle blending boundaries and compression artifacts that fool single-stream classifiers.
   * **Explainable AI (XAI):** Integrated Grad-CAM to render real-time visual heatmaps directly on suspected facial crops, giving transparent visual justification behind confidence scores.
   * **Decoupled Inference Backend:** FastAPI microservice supporting chunked video frame extraction and batched model inference feeding an asynchronous Next.js interface.
-* **Links:** [Source Code](https://github.com/AkohMicheal/Deepfake-Complete-WebApp-Project) · [Vercel Demo](https://deepfake-scanner-web.vercel.app/)
+* **Links:** [Source Code](https://github.com/AkohMicheal/Deepfake-Complete-WebApp-Project) · [Vercel Demo](https://deepfake-scanner-web.vercel.app/) · [Kaggle Models](https://www.kaggle.com/akohmicheal/models)
 
 ---
 
